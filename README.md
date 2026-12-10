@@ -20,8 +20,6 @@ Sou estudante de Análise e Desenvolvimento de Sistemas na Universidade de Mogi 
 ## 📊 Estatísticas do GitHub
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Eduardoss-dev&show_icons=true&theme=tokyonight&hide_border=true" alt="Estatísticas" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardoss-dev&layout=compact&theme=tokyonight&hide_border=true" alt="Linguagens" />
 </p>
 <p align="center"><img src="https://streak-stats.demolab.com?user=Eduardoss-dev&theme=tokyonight&hide_border=true" alt="Sequência de contribuições" /></p>
 
